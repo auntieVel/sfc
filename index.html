@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script src="https://outrightphiladelphia.com/4a/29/a0/4a29a07b53f1c99aec2295cefc6cf340.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>POV: You stopped scrolling because the pink vibe caught your eye. 💖👀</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+    background:
+    radial-gradient(circle at top left,#ff7bc6,#ff5eb2 30%,#9b59ff 80%);
+    padding:20px;
+}
+
+.card{
+    width:100%;
+    max-width:560px;
+    background:#ffffff;
+    border-radius:24px;
+    padding:40px 32px;
+    text-align:center;
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+
+.logo{
+    font-size:60px;
+    margin-bottom:15px;
+}
+
+h1{
+    color:#222;
+    margin-bottom:15px;
+}
+
+.description{
+    color:#555;
+    line-height:1.7;
+    margin-bottom:20px;
+}
+
+.notice{
+    background:#fff5fa;
+    border:1px solid #ffd4ea;
+    color:#444;
+    padding:16px;
+    border-radius:12px;
+    margin-bottom:20px;
+}
+
+.check{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    text-align:left;
+    margin-bottom:25px;
+}
+
+.check input{
+    margin-top:4px;
+}
+
+.btn{
+    width:100%;
+    border:none;
+    border-radius:12px;
+    padding:15px;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.enter{
+    background:#ff4fa3;
+    color:white;
+}
+
+.enter:hover{
+    transform:translateY(-2px);
+}
+
+.enter:disabled{
+    opacity:.5;
+    cursor:not-allowed;
+    transform:none;
+}
+
+.exit{
+    margin-top:12px;
+    background:#ececec;
+    color:#333;
+}
+
+.footer{
+    margin-top:25px;
+    font-size:13px;
+    color:#777;
+}
+
+@media(max-width:600px){
+    .card{
+        padding:30px 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<div class="logo">🔞</div>
+
+<h1>Age Verification</h1>
+
+<p class="description">
+This website is intended only for visitors who are at least 18 years old.
+Please confirm your age before continuing.
+</p>
+
+<div class="notice">
+You must meet the legal age requirement in your country or region before entering.
+</div>
+
+<div class="check">
+<input type="checkbox" id="agree" onchange="toggleButton()">
+
+<label for="agree">
+I confirm that I am at least 18 years old and I agree to continue.
+</label>
+</div>
+
+<button
+id="enterBtn"
+class="btn enter"
+disabled
+onclick="enterSite()">
+ENTER SITE
+</button>
+
+<button
+class="btn exit"
+onclick="leaveSite()">
+LEAVE
+</button>
+
+<div class="footer">
+© 2026 • All Rights Reserved
+</div>
+
+</div>
+
+<script>
+
+const TARGET_URL = "https://omg10.com/4/11065842";
+
+window.onload = function(){
+
+    if(localStorage.getItem("age_verified") === "true"){
+        window.location.href = TARGET_URL;
+    }
+
+}
+
+function toggleButton(){
+    document.getElementById("enterBtn").disabled =
+    !document.getElementById("agree").checked;
+}
+
+function enterSite(){
+
+    localStorage.setItem("age_verified","true");
+
+    window.location.href = TARGET_URL;
+}
+
+function leaveSite(){
+
+    window.location.href = "https://www.google.com";
+}
+</script>
+<script type="text/javascript">var _Hasync= _Hasync|| [];
+_Hasync.push(['Histats.start', '1,4965921,4,100,103,48,00011111']);
+_Hasync.push(['Histats.fasi', '1']);
+_Hasync.push(['Histats.track_hits', '']);
+(function() {
+var hs = document.createElement('script'); hs.type = 'text/javascript'; hs.async = true;
+hs.src = ('//s10.histats.com/js15_as.js');
+(document.getElementsByTagName('head')[0] || document.getElementsByTagName('body')[0]).appendChild(hs);
+})();</script>
+<noscript><a href="/" target="_blank"><img  src="//sstatic1.histats.com/0.gif?4965921&101" alt="" border="0"></a></noscript>
+<!-- Histats.com  END  -->
+
+</body>
+</html>
+```
